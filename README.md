@@ -16,6 +16,13 @@ bundles, and E2E smoke cases consuming published `@ipab/*` packages.
 - [Shell Smoke](test/shell-smoke/README.md) (`@ipab/test-shell-smoke`): baseline
   persistent-shell E2E test case. See [E2E Test Plan](test/TEST_PLAN.md).
 
+## Experiments
+
+The [MCP Apps capability probe](experiments/mcp-apps-probe/README.md) runs over
+stdio or as a local HTTP browser simulator without Docker or npm dependencies.
+See the [original findings](experiments/mcp-apps-probe/REPORT.md) for the
+capability matrix and its sources.
+
 ## Development
 
 ```sh
